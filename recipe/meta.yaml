@@ -3,7 +3,7 @@
 
 package:
   name: r-parameters
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c606e0a127e5deb0472dadfb326347cbdd0944aafea18777aef6761259fef882
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
